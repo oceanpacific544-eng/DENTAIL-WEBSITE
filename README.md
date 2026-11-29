@@ -1,4 +1,3 @@
-https://ai.studio/apps/bad031d8-7918-425a-9e9f-404bb3e9712f?fullscreenApplet=true
 <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e75b6,100:06b6d4&height=160&section=header&text=Hi%20%F0%9F%91%8B%2C%20I%27m%20Prashant&fontSize=34&fontColor=ffffff&animation=twinkling" width="100%" />
@@ -20,13 +19,14 @@ https://ai.studio/apps/bad031d8-7918-425a-9e9f-404bb3e9712f?fullscreenApplet=tru
 
 ### 🚀 About Me & Current Focus
 
-* 🔭 **Building:** Frontend & full-stack web applications — currently working on [DENTAL-WEBSITE](https://github.com/oceanpacific544-eng/DENTAIL-WEBSITE)
-* 🌱 **Deep-Diving Into:** **Operating Systems** (processes, memory management, scheduling, and system calls) & **Ethical Hacking**
-* 👨‍💻 **Portfolio & Experience:** Connect with me on [LinkedIn](https://www.linkedin.com/in/prashant-kumar-b37515434/)
-* 📝 **Writing:** Articles & notes on **Hacking, Security & Hacker Life**
-* 💬 **Ask Me About:** Full-stack web development, UI/UX fundamentals, Linux workflows, and security basics
-* ⚡ **Fun Fact:** Student balancing code, OS internals, and security labs
-* 📫 **Reach Out:** `oceanpacific544@gmail.com`
+- 🔭 **Building:** Frontend & full-stack web applications — currently working on [DENTAL-WEBSITE](https://github.com/oceanpacific544-eng/DENTAIL-WEBSITE)
+- 🚀 **Live AI App:** Try out my interactive app on [Google AI Studio](https://ai.studio/apps/bad031d8-7918-425a-9e9f-404bb3e9712f?fullscreenApplet=true)
+- 🌱 **Deep-Diving Into:** **Operating Systems** (processes, memory management, scheduling, and system calls) & **Ethical Hacking**
+- 👨‍💻 **Portfolio & Experience:** Connect with me on [LinkedIn](https://www.linkedin.com/in/prashant-kumar-b37515434/)
+- 📝 **Writing:** Articles & notes on **Hacking, Security & Hacker Life**
+- 💬 **Ask Me About:** Full-stack web development, UI/UX fundamentals, Linux workflows, and security basics
+- ⚡ **Fun Fact:** Student balancing code, OS internals, and security labs
+- 📫 **Reach Out:** `oceanpacific544@gmail.com`
 
 ---
 
@@ -41,6 +41,9 @@ https://ai.studio/apps/bad031d8-7918-425a-9e9f-404bb3e9712f?fullscreenApplet=tru
   </a>
   <a href="https://instagram.com/345345p4m" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://ai.studio/apps/bad031d8-7918-425a-9e9f-404bb3e9712f?fullscreenApplet=true" target="_blank">
+    <img src="https://img.shields.io/badge/Live%20AI%20App-06B6D4?style=for-the-badge&logo=google&logoColor=white" alt="Live AI App" />
   </a>
   <a href="mailto:oceanpacific544@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
