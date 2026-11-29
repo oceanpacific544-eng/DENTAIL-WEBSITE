@@ -21,6 +21,7 @@
 
 - 🔭 **Building:** Frontend & full-stack web applications — currently working on [DENTAL-WEBSITE](https://github.com/oceanpacific544-eng/DENTAIL-WEBSITE)
 - 🚀 **Live AI App:** Try out my interactive app on [Google AI Studio](https://ai.studio/apps/bad031d8-7918-425a-9e9f-404bb3e9712f?fullscreenApplet=true)
+- 🌐 **Live Web Deployment:** Check out my deployed cloud app on [Cloud Run](https://ais-pre-ofrs7ox6p5dwgxlmos57cr-242073493043.asia-east1.run.app)
 - 🌱 **Deep-Diving Into:** **Operating Systems** (processes, memory management, scheduling, and system calls) & **Ethical Hacking**
 - 👨‍💻 **Portfolio & Experience:** Connect with me on [LinkedIn](https://www.linkedin.com/in/prashant-kumar-b37515434/)
 - 📝 **Writing:** Articles & notes on **Hacking, Security & Hacker Life**
@@ -44,6 +45,9 @@
   </a>
   <a href="https://ai.studio/apps/bad031d8-7918-425a-9e9f-404bb3e9712f?fullscreenApplet=true" target="_blank">
     <img src="https://img.shields.io/badge/Live%20AI%20App-06B6D4?style=for-the-badge&logo=google&logoColor=white" alt="Live AI App" />
+  </a>
+  <a href="https://ais-pre-ofrs7ox6p5dwgxlmos57cr-242073493043.asia-east1.run.app" target="_blank">
+    <img src="https://img.shields.io/badge/Live%20Cloud%20App-0E75B6?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Live Cloud App" />
   </a>
   <a href="mailto:oceanpacific544@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
